@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "UpdatePrompts Example",
+    "name": "AppexForcedUpdate Example",
     "slug": "react-native-update-prompts-example",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -13,7 +13,7 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "updateprompts.example"
+      "bundleIdentifier": "appexforcedupdate.example"
     },
     "android": {
       "adaptiveIcon": {
@@ -22,7 +22,7 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "package": "updateprompts.example"
+      "package": "appexforcedupdate.example"
     },
     "web": {
       "favicon": "./assets/favicon.png"
